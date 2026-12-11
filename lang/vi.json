@@ -1,0 +1,22 @@
+{
+  "name": "Tiếng Việt",
+  "week_file": "AI-tuan-nay.md",
+  "week_title": "AI tuần này",
+  "week_this_machine": "Máy tính này (nhật ký Claude Code, tính theo giá niêm yết)",
+  "week_team": "Báo cáo chi tiêu của tổ chức",
+  "week_otel": "OpenTelemetry (claude_code.cost.usage)",
+  "week_idle": "Suất không ai dùng",
+  "guard_head": "billcall: chi phí AI trên máy tính này theo giá niêm yết - {parts}",
+  "guard_day": "hôm nay {spent} trên {budget} ({share}%)",
+  "guard_month": "tháng này {spent} trên {budget} ({share}%)",
+  "guard_spent": ". Ngân sách đã hết: hãy báo cho người dùng và hỏi người phụ trách trước khi tiếp tục.",
+  "guard_80": ". Đã dùng hết 80% ngân sách.",
+  "guard_50": ". Đã dùng hết một nửa ngân sách.",
+  "guard_partial": " (tính từ một phần nhật ký: quá trình quét dừng vì hết thời gian)",
+  "ratio_headline": "Tóm tắt: các mô hình Trung Quốc giá rẻ (DeepSeek V4.1 Flash, Qwen3.8-flash, GLM-5.3-Flash, MiMo-v2.6-flash, MiniMax M3) rẻ hơn Claude {low}-{high} lần trên mỗi 1M token: so với Haiku 4.5 là {haiku}, so với Sonnet 5.5 là {sonnet}. So với Sonnet, đây là chuyển sang mô hình yếu hơn, không đơn thuần là tiết kiệm.",
+  "ratio_other": "- so với {model}: {range}",
+  "ratio_conditions": "Điều kiện: giá niêm yết của API riêng của từng nhà cung cấp lấy từ data/prices.json ({updated}), trên mỗi 1M token, tỷ lệ trộn 3 đầu vào : 1 đầu ra, không cache, không batch; DeepSeek theo giá giờ cao điểm; bậc prompt thấp nhất. Tỷ lệ lớn hơn 1 nghĩa là mô hình Trung Quốc rẻ hơn. Chỉ số chất lượng: Artificial Analysis Intelligence Index như ghi trong dòng (các biến thể khác nhau: max, high). Mỗi nhà cung cấp dùng tokenizer khác nhau nên cùng một văn bản không cho cùng số token; Claude 5.x đếm khoảng 1.3x số token của tokenizer Claude trước đó (tokenizer_factor của dòng), làm tỷ lệ của Sonnet 5.5 tăng tới 1.3x với cùng văn bản. Kimi K2.7-code (Moonshot không có mô hình hạng flash) có trong bảng nhưng không có trong phần tóm tắt.",
+  "guard_in_seat": "billcall: mức dùng trong suất trên máy tính này - hôm nay {day}, tháng này {month} theo giá niêm yết API; trong hạn mức của suất thì không bị tính bằng đô la",
+  "trace_file": "dau-vet-AI.md",
+  "trace_title": "Các agent đã làm gì"
+}

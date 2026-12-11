@@ -1,0 +1,22 @@
+{
+  "name": "አማርኛ",
+  "week_file": "የዚህ-ሳምንት-AI.md",
+  "week_title": "የዚህ ሳምንት AI",
+  "week_this_machine": "ይህ ኮምፒውተር (የ Claude Code መዝገቦች፣ በዝርዝር ዋጋ)",
+  "week_team": "የድርጅቱ የወጪ ሪፖርት",
+  "week_otel": "OpenTelemetry (claude_code.cost.usage)",
+  "week_idle": "ማንም ያልተጠቀመባቸው መቀመጫዎች",
+  "guard_head": "billcall: በዚህ ኮምፒውተር ላይ የ AI ወጪ በዝርዝር ዋጋ - {parts}",
+  "guard_day": "ዛሬ {spent} ከ{budget} ({share}%)",
+  "guard_month": "በዚህ ወር {spent} ከ{budget} ({share}%)",
+  "guard_spent": "። በጀቱ አልቋል፤ ለሰውየው ይንገሩ እና ከመቀጠልዎ በፊት ኃላፊውን ይጠይቁ።",
+  "guard_80": "። 80% የበጀቱ ተጠቅሟል።",
+  "guard_50": "። ግማሽ በጀቱ ተጠቅሟል።",
+  "guard_partial": " (ከመዝገቦች ከፊሉ ተቆጥሯል፤ ፍተሻው በጊዜ ገደብ ቆሟል)",
+  "ratio_headline": "ማጠቃለያ፦ ርካሽ የቻይና ሞዴሎች (DeepSeek V4.1 Flash፣ Qwen3.8-flash፣ GLM-5.3-Flash፣ MiMo-v2.6-flash፣ MiniMax M3) በ1M ቶከን ከ Claude {low}-{high} እጥፍ ርካሽ ናቸው፦ ከ Haiku 4.5 ጋር {haiku}፣ ከ Sonnet 5.5 ጋር {sonnet}። ከ Sonnet ጋር ሲወዳደር ይህ ወደ ደካማ ሞዴል መሸጋገር ነው እንጂ ቀላል ቁጠባ አይደለም።",
+  "ratio_other": "- ከ{model} ጋር፦ {range}",
+  "ratio_conditions": "ሁኔታዎች፦ የእያንዳንዱ አቅራቢ የራሱ API የዝርዝር ዋጋዎች ከ data/prices.json ({updated})፣ በ1M ቶከን፣ የ3 ግብዓት : 1 ውጤት ድብልቅ፣ ያለ ካሽ፣ ያለ ባች፤ DeepSeek በከፍተኛ ሰዓት ዋጋ፤ ዝቅተኛው የprompt ደረጃ። ከ1 በላይ የሆነ ሬሾ የቻይናው ሞዴል ርካሽ ነው ማለት ነው። የጥራት መለኪያ፦ Artificial Analysis Intelligence Index በረድፉ እንደተመዘገበው (ዓይነቶች ይለያያሉ፦ max፣ high)። የአቅራቢዎች ቶከናይዘሮች ይለያያሉ፣ ስለዚህ ተመሳሳይ ጽሑፍ ተመሳሳይ የቶከን ብዛት አይኖረውም፤ Claude 5.x ከቀድሞው የ Claude ቶከናይዘር ወደ 1.3x ቶከኖችን ይቆጥራል (የረድፉ tokenizer_factor)፣ ይህም ለተመሳሳይ ጽሑፍ የ Sonnet 5.5 ሬሾዎችን እስከ 1.3x ይጨምራል። Kimi K2.7-code (Moonshot የflash ደረጃ ሞዴል የላትም) በሰንጠረዡ ውስጥ አለ ግን በማጠቃለያው ውስጥ የለም።",
+  "guard_in_seat": "billcall: በዚህ ኮምፒውተር ላይ በመቀመጫ ውስጥ የሚደረግ አጠቃቀም - ዛሬ {day}፣ በዚህ ወር {month} በ API የዝርዝር ዋጋ፤ በመቀመጫው ድርሻ ውስጥ ከሆነ በዶላር አይከፈልም",
+  "trace_file": "ዱካ-AI.md",
+  "trace_title": "ወኪሎቹ ምን አደረጉ"
+}

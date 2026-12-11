@@ -1,0 +1,22 @@
+{
+  "name": "Kiswahili",
+  "week_file": "AI-wiki-hii.md",
+  "week_title": "AI wiki hii",
+  "week_this_machine": "Kompyuta hii (kumbukumbu za Claude Code, kwa bei ya orodha)",
+  "week_team": "Ripoti ya matumizi ya shirika",
+  "week_otel": "OpenTelemetry (claude_code.cost.usage)",
+  "week_idle": "Viti ambavyo hakuna aliyevitumia",
+  "guard_head": "billcall: matumizi ya AI kwenye kompyuta hii kwa bei ya orodha - {parts}",
+  "guard_day": "leo {spent} kati ya {budget} ({share}%)",
+  "guard_month": "mwezi huu {spent} kati ya {budget} ({share}%)",
+  "guard_spent": ". Bajeti imeisha: mwambie mtu husika na mwulize anayewajibika kabla ya kuendelea.",
+  "guard_80": ". 80% ya bajeti imeisha.",
+  "guard_50": ". Nusu ya bajeti imeisha.",
+  "guard_partial": " (imehesabiwa kutoka sehemu ya kumbukumbu: uchanganuzi ulisimama kwa kikomo cha muda)",
+  "ratio_headline": "Muhtasari: modeli za bei nafuu za China (DeepSeek V4.1 Flash, Qwen3.8-flash, GLM-5.3-Flash, MiMo-v2.6-flash, MiniMax M3) ni nafuu mara {low}-{high} kuliko Claude kwa kila tokeni 1M: ikilinganishwa na Haiku 4.5 {haiku}, na Sonnet 5.5 {sonnet}. Ikilinganishwa na Sonnet, huu ni kuhamia modeli dhaifu zaidi, si akiba tupu.",
+  "ratio_other": "- ikilinganishwa na {model}: {range}",
+  "ratio_conditions": "Masharti: bei za orodha za API ya kila muuzaji kutoka data/prices.json ({updated}), kwa tokeni 1M, mchanganyiko wa 3 za kuingiza : 1 ya kutoa, bila akiba (cache) wala batch; DeepSeek kwa bei ya saa za kilele; kiwango cha chini kabisa cha prompt. Uwiano zaidi ya 1 unamaanisha modeli ya China ni nafuu zaidi. Kielezo cha ubora: Artificial Analysis Intelligence Index kama ilivyorekodiwa kwenye mstari (matoleo hutofautiana: max, high). Vigawa-tokeni hutofautiana kati ya wauzaji, kwa hiyo maandishi yale yale hayana idadi ileile ya tokeni; Claude 5.x huhesabu takriban 1.3x ya tokeni za kigawa-tokeni cha awali cha Claude (tokenizer_factor ya mstari), jambo linaloongeza uwiano wa Sonnet 5.5 hadi 1.3x kwa maandishi yale yale. Kimi K2.7-code (Moonshot haina modeli ya daraja la flash) iko kwenye jedwali lakini si kwenye muhtasari.",
+  "guard_in_seat": "billcall: matumizi ndani ya kiti kwenye kompyuta hii - leo {day}, mwezi huu {month} kwa bei ya orodha ya API; ndani ya posho ya kiti hayatozwi kwa dola",
+  "trace_file": "ufuatiliaji-AI.md",
+  "trace_title": "Wakala walifanya nini"
+}

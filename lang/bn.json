@@ -1,0 +1,22 @@
+{
+  "name": "বাংলা",
+  "week_file": "এই-সপ্তাহের-AI.md",
+  "week_title": "এই সপ্তাহের AI",
+  "week_this_machine": "এই কম্পিউটার (Claude Code লগ, তালিকা-মূল্যে)",
+  "week_team": "প্রতিষ্ঠানের খরচের রিপোর্ট",
+  "week_otel": "OpenTelemetry (claude_code.cost.usage)",
+  "week_idle": "যে সিট কেউ ব্যবহার করেনি",
+  "guard_head": "billcall: এই কম্পিউটারে AI খরচ তালিকা-মূল্যে - {parts}",
+  "guard_day": "আজ {budget}-এর মধ্যে {spent} ({share}%)",
+  "guard_month": "এই মাসে {budget}-এর মধ্যে {spent} ({share}%)",
+  "guard_spent": "। বাজেট শেষ: ব্যক্তিটিকে জানান এবং এগোনোর আগে দায়িত্বপ্রাপ্ত ব্যক্তিকে জিজ্ঞেস করুন।",
+  "guard_80": "। বাজেটের 80% শেষ।",
+  "guard_50": "। বাজেটের অর্ধেক শেষ।",
+  "guard_partial": " (লগের একটি অংশ থেকে গোনা: সময়সীমায় স্ক্যান থেমে গেছে)",
+  "ratio_headline": "সারকথা: সস্তা চীনা মডেলগুলো (DeepSeek V4.1 Flash, Qwen3.8-flash, GLM-5.3-Flash, MiMo-v2.6-flash, MiniMax M3) প্রতি 1M টোকেনে Claude-এর চেয়ে {low}-{high} গুণ সস্তা: Haiku 4.5-এর তুলনায় {haiku}, Sonnet 5.5-এর তুলনায় {sonnet}। Sonnet-এর তুলনায় এটি দুর্বল মডেলে যাওয়া, নিছক সাশ্রয় নয়।",
+  "ratio_other": "- {model}-এর তুলনায়: {range}",
+  "ratio_conditions": "শর্ত: প্রতিটি সরবরাহকারীর নিজস্ব API-র তালিকা-মূল্য data/prices.json থেকে ({updated}), প্রতি 1M টোকেনে, 3 ইনপুট : 1 আউটপুটের মিশ্রণে, ক্যাশ ও ব্যাচ ছাড়া; DeepSeek ব্যস্ত-সময়ের দামে; সবচেয়ে নিচের প্রম্পট স্তর। অনুপাত 1-এর বেশি মানে চীনা মডেল সস্তা। মানের সূচক: Artificial Analysis Intelligence Index, সারিতে যেভাবে লেখা আছে (ভ্যারিয়েন্ট আলাদা: max, high)। সরবরাহকারীভেদে টোকেনাইজার আলাদা, তাই একই লেখায় টোকেনের সংখ্যা এক হয় না; Claude 5.x আগের Claude টোকেনাইজারের প্রায় 1.3x টোকেন গোনে (সারির tokenizer_factor), ফলে একই লেখার জন্য Sonnet 5.5-এর অনুপাত সর্বোচ্চ 1.3x বাড়ে। Kimi K2.7-code (Moonshot-এর flash শ্রেণির মডেল নেই) তালিকায় আছে, কিন্তু সারকথায় নেই।",
+  "guard_in_seat": "billcall: এই কম্পিউটারে সিটের ভেতরের ব্যবহার - আজ {day}, এই মাসে {month}, API তালিকা-মূল্যে; সিটের সীমার মধ্যে থাকলে ডলারে বিল হয় না",
+  "trace_file": "ট্রেস-AI.md",
+  "trace_title": "এজেন্টরা কী করেছে"
+}

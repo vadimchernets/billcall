@@ -1,0 +1,22 @@
+{
+  "name": "Hausa",
+  "week_file": "AI-wannan-mako.md",
+  "week_title": "AI a wannan makon",
+  "week_this_machine": "Wannan kwamfuta (bayanan Claude Code, a farashin jeri)",
+  "week_team": "Rahoton kashe kuɗin ƙungiya",
+  "week_otel": "OpenTelemetry (claude_code.cost.usage)",
+  "week_idle": "Kujerun da babu wanda ya yi amfani da su",
+  "guard_head": "billcall: kashe kuɗi kan AI a wannan kwamfuta a farashin jeri - {parts}",
+  "guard_day": "yau {spent} cikin {budget} ({share}%)",
+  "guard_month": "a wannan watan {spent} cikin {budget} ({share}%)",
+  "guard_spent": ". Kasafin kuɗi ya ƙare: gaya wa mutumin kuma ka tambayi wanda ke da alhaki kafin ka ci gaba.",
+  "guard_80": ". An kashe kashi 80% na kasafin kuɗi.",
+  "guard_50": ". An kashe rabin kasafin kuɗi.",
+  "guard_partial": " (an ƙidaya daga wani ɓangare na bayanan: binciken ya tsaya saboda iyakar lokaci)",
+  "ratio_headline": "Taƙaitawa: samfuran China masu arha (DeepSeek V4.1 Flash, Qwen3.8-flash, GLM-5.3-Flash, MiMo-v2.6-flash, MiniMax M3) sun fi Claude arha sau {low}-{high} a kowane token 1M: idan aka kwatanta da Haiku 4.5 {haiku}, da Sonnet 5.5 {sonnet}. Idan aka kwatanta da Sonnet, wannan komawa ne ga samfuri mai rauni, ba tanadi kawai ba.",
+  "ratio_other": "- idan aka kwatanta da {model}: {range}",
+  "ratio_conditions": "Sharuɗɗa: farashin jerin API na kowane mai sayarwa daga data/prices.json ({updated}), a kowane token 1M, haɗin 3 shigarwa : 1 fitarwa, ba tare da cache ba, ba tare da batch ba; DeepSeek a farashin lokacin cunkoso; mafi ƙasƙantar matakin prompt. Rabo da ya fi 1 yana nufin samfurin China ya fi arha. Ma'aunin inganci: Artificial Analysis Intelligence Index kamar yadda aka rubuta a jere (nau'ikan sun bambanta: max, high). Masu raba token na masu sayarwa sun bambanta, don haka rubutu ɗaya ba shi da adadin token iri ɗaya; Claude 5.x yana ƙidaya kusan 1.3x na token na mai raba token na Claude na baya (tokenizer_factor na jere), wanda ke ƙara rabon Sonnet 5.5 har zuwa 1.3x ga rubutu ɗaya. Kimi K2.7-code (Moonshot ba ta da samfurin rukunin flash) yana cikin tebur amma ba cikin taƙaitawa ba.",
+  "guard_in_seat": "billcall: amfani a cikin kujera a wannan kwamfuta - yau {day}, a wannan watan {month} a farashin jerin API; cikin izinin kujera ba a cajin sa da dala",
+  "trace_file": "alamun-AI.md",
+  "trace_title": "Abin da wakilai suka yi"
+}

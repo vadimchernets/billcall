@@ -1,0 +1,22 @@
+{
+  "name": "Bahasa Indonesia",
+  "week_file": "AI-minggu-ini.md",
+  "week_title": "AI minggu ini",
+  "week_this_machine": "Komputer ini (log Claude Code, dengan harga resmi)",
+  "week_team": "Laporan pengeluaran organisasi",
+  "week_otel": "OpenTelemetry (claude_code.cost.usage)",
+  "week_idle": "Seat yang tidak dipakai siapa pun",
+  "guard_head": "billcall: pengeluaran AI di komputer ini dengan harga resmi - {parts}",
+  "guard_day": "hari ini {spent} dari {budget} ({share}%)",
+  "guard_month": "bulan ini {spent} dari {budget} ({share}%)",
+  "guard_spent": ". Anggaran habis: beri tahu orangnya dan tanyakan kepada penanggung jawab sebelum melanjutkan.",
+  "guard_80": ". 80% anggaran sudah terpakai.",
+  "guard_50": ". Setengah anggaran sudah terpakai.",
+  "guard_partial": " (dihitung dari sebagian log: pemindaian berhenti karena batas waktu)",
+  "ratio_headline": "Ringkasan: model Tiongkok yang murah (DeepSeek V4.1 Flash, Qwen3.8-flash, GLM-5.3-Flash, MiMo-v2.6-flash, MiniMax M3) {low}-{high} kali lebih murah daripada Claude per 1M token: dibanding Haiku 4.5 {haiku}, dibanding Sonnet 5.5 {sonnet}. Dibanding Sonnet, ini berarti pindah ke model yang lebih lemah, bukan penghematan murni.",
+  "ratio_other": "- dibanding {model}: {range}",
+  "ratio_conditions": "Syarat: harga resmi API milik masing-masing vendor dari data/prices.json ({updated}), per 1M token, campuran 3 input : 1 output, tanpa cache, tanpa batch; DeepSeek dengan harga jam sibuk; tingkat prompt terendah. Rasio di atas 1 berarti model Tiongkok lebih murah. Indeks kualitas: Artificial Analysis Intelligence Index seperti yang tercatat di baris (variannya berbeda: max, high). Tokenizer tiap vendor berbeda, sehingga teks yang sama tidak sama jumlah tokennya; Claude 5.x menghitung sekitar 1.3x token dari tokenizer Claude sebelumnya (tokenizer_factor di baris), yang menaikkan rasio Sonnet 5.5 hingga 1.3x untuk teks yang sama. Kimi K2.7-code (Moonshot tidak punya model kelas flash) ada di tabel tetapi tidak di ringkasan.",
+  "guard_in_seat": "billcall: pemakaian dalam seat di komputer ini - hari ini {day}, bulan ini {month} dengan harga resmi API; selama masih dalam jatah seat, tidak ditagih dalam dolar",
+  "trace_file": "jejak-AI.md",
+  "trace_title": "Apa yang dikerjakan agen"
+}

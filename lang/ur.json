@@ -1,0 +1,22 @@
+{
+  "name": "اردو",
+  "week_file": "اس-ہفتے-کی-AI.md",
+  "week_title": "اس ہفتے کی AI",
+  "week_this_machine": "یہ کمپیوٹر (Claude Code کے لاگز، فہرست کی قیمت پر)",
+  "week_team": "ادارے کی اخراجات کی رپورٹ",
+  "week_otel": "OpenTelemetry (claude_code.cost.usage)",
+  "week_idle": "وہ سیٹس جو کسی نے استعمال نہیں کیں",
+  "guard_head": "billcall: اس کمپیوٹر پر AI کا خرچ فہرست کی قیمت پر - {parts}",
+  "guard_day": "آج {budget} میں سے {spent} ({share}%)",
+  "guard_month": "اس مہینے {budget} میں سے {spent} ({share}%)",
+  "guard_spent": "۔ بجٹ ختم ہو گیا: متعلقہ شخص کو بتائیں اور آگے بڑھنے سے پہلے ذمہ دار سے پوچھیں۔",
+  "guard_80": "۔ بجٹ کا 80% خرچ ہو چکا ہے۔",
+  "guard_50": "۔ آدھا بجٹ خرچ ہو چکا ہے۔",
+  "guard_partial": " (لاگز کے ایک حصے سے گنا گیا: اسکین وقت کی حد پر رک گیا)",
+  "ratio_headline": "خلاصہ: سستے چینی ماڈل (DeepSeek V4.1 Flash، Qwen3.8-flash، GLM-5.3-Flash، MiMo-v2.6-flash، MiniMax M3) فی 1M ٹوکن Claude سے {low}-{high} گنا سستے ہیں: Haiku 4.5 کے مقابلے میں {haiku}، Sonnet 5.5 کے مقابلے میں {sonnet}۔ Sonnet کے مقابلے میں یہ کمزور ماڈل پر جانا ہے، سیدھی بچت نہیں۔",
+  "ratio_other": "- {model} کے مقابلے میں: {range}",
+  "ratio_conditions": "شرائط: ہر فراہم کنندہ کے اپنے API کی فہرست کی قیمتیں data/prices.json سے ({updated})، فی 1M ٹوکن، 3 ان پٹ : 1 آؤٹ پٹ کے ملاپ سے، بغیر کیشے اور بغیر بیچ کے؛ DeepSeek اپنے مصروف اوقات کی قیمت پر؛ پرامپٹ کا سب سے نچلا درجہ۔ 1 سے زیادہ تناسب کا مطلب ہے کہ چینی ماڈل سستا ہے۔ معیار کا اشاریہ: Artificial Analysis Intelligence Index جیسا قطار میں درج ہے (اقسام مختلف ہیں: max، high)۔ فراہم کنندگان کے ٹوکنائزر مختلف ہیں، اس لیے ایک ہی متن کے ٹوکن برابر نہیں ہوتے؛ Claude 5.x پچھلے Claude ٹوکنائزر کے تقریباً 1.3x ٹوکن گنتا ہے (قطار کا tokenizer_factor)، جس سے اسی متن کے لیے Sonnet 5.5 کے تناسب 1.3x تک بڑھ جاتے ہیں۔ Kimi K2.7-code (Moonshot کے پاس flash درجے کا ماڈل نہیں) جدول میں ہے مگر خلاصے میں نہیں۔",
+  "guard_in_seat": "billcall: اس کمپیوٹر پر سیٹ کے اندر کا استعمال - آج {day}، اس مہینے {month}، API کی فہرست کی قیمت پر؛ سیٹ کی حد کے اندر اس کا ڈالر میں بل نہیں بنتا",
+  "trace_file": "ٹریس-AI.md",
+  "trace_title": "ایجنٹس نے کیا کیا"
+}

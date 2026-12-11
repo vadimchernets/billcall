@@ -1,0 +1,22 @@
+{
+  "name": "Filipino",
+  "week_file": "AI-ngayong-linggo.md",
+  "week_title": "AI ngayong linggo",
+  "week_this_machine": "Ang computer na ito (mga log ng Claude Code, sa presyong nakalista)",
+  "week_team": "Ulat ng gastos ng organisasyon",
+  "week_otel": "OpenTelemetry (claude_code.cost.usage)",
+  "week_idle": "Mga seat na walang gumamit",
+  "guard_head": "billcall: gastos sa AI sa computer na ito sa presyong nakalista - {parts}",
+  "guard_day": "ngayong araw {spent} sa {budget} ({share}%)",
+  "guard_month": "ngayong buwan {spent} sa {budget} ({share}%)",
+  "guard_spent": ". Ubos na ang badyet: sabihin sa tao at itanong sa responsable bago magpatuloy.",
+  "guard_80": ". 80% ng badyet ang nagastos na.",
+  "guard_50": ". Kalahati ng badyet ang nagastos na.",
+  "guard_partial": " (binilang mula sa bahagi ng mga log: huminto ang pag-scan dahil sa limitasyon ng oras)",
+  "ratio_headline": "Buod: ang mga murang modelong Tsino (DeepSeek V4.1 Flash, Qwen3.8-flash, GLM-5.3-Flash, MiMo-v2.6-flash, MiniMax M3) ay {low}-{high} beses na mas mura kaysa sa Claude kada 1M token: kumpara sa Haiku 4.5 {haiku}, kumpara sa Sonnet 5.5 {sonnet}. Kumpara sa Sonnet, paglipat ito sa mas mahinang modelo, hindi simpleng tipid.",
+  "ratio_other": "- kumpara sa {model}: {range}",
+  "ratio_conditions": "Mga kondisyon: mga presyong nakalista ng sariling API ng bawat vendor mula sa data/prices.json ({updated}), kada 1M token, halong 3 input : 1 output, walang cache, walang batch; DeepSeek sa presyo ng peak hour; ang pinakamababang antas ng prompt. Ang ratio na higit sa 1 ay nangangahulugang mas mura ang modelong Tsino. Indeks ng kalidad: Artificial Analysis Intelligence Index ayon sa nakatala sa hanay (magkakaiba ang variant: max, high). Magkakaiba ang tokenizer ng mga vendor, kaya hindi pareho ang bilang ng token ng iisang teksto; mga 1.3x ng token ng dating tokenizer ng Claude ang binibilang ng Claude 5.x (ang tokenizer_factor ng hanay), kaya tumataas ang mga ratio ng Sonnet 5.5 nang hanggang 1.3x para sa parehong teksto. Ang Kimi K2.7-code (walang flash-class na modelo ang Moonshot) ay nasa talahanayan ngunit wala sa buod.",
+  "guard_in_seat": "billcall: paggamit sa loob ng seat sa computer na ito - ngayong araw {day}, ngayong buwan {month} sa presyong nakalista ng API; sa loob ng allowance ng seat, hindi ito sinisingil sa dolyar",
+  "trace_file": "bakas-AI.md",
+  "trace_title": "Ano ang ginawa ng mga agent"
+}
