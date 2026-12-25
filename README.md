@@ -27,11 +27,10 @@ sets AI up and the one who pays for it. Repository: [github.com/vadimchernets/bi
 From the Poly A1 catalogue, by its link — no git and no account needed:
 
 ```
-/plugin marketplace add https://github.com/vadimchernets/poly-a1-plugins/releases/latest/download/marketplace.json
+/plugin marketplace add https://raw.githubusercontent.com/vadimchernets/poly-a1-plugins/main/.claude-plugin/marketplace.json
 /plugin install billcall@poly-a1
 ```
 
-If that address does not answer, the same file is at `https://raw.githubusercontent.com/vadimchernets/poly-a1-plugins/main/.claude-plugin/marketplace.json`.
 
 Then say what you want counted: "what would Claude cost our 12 people", "what did we spend this week",
 "set a budget of 40 dollars a day". The skill writes the company profile with you and runs the command.
